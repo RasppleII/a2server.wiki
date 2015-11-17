@@ -9,3 +9,5 @@ Finally large portions of A2SERVER's installer are useful as standalone componen
 ## Useful links
 
 Ivan has provided a fair bit of information and notes he's used up until now.  It ought to go here.
+
+[How to fix sys/cdevs.h error that prevents building on Raspbian](https://github.com/RasppleII/a2server/wiki/Fixing-sys-cdevs.h)
