@@ -1,6 +1,6 @@
 # Apple II archive formats
 
-Contributed by Ivan Drucker in late October 2015 as [#20](https://github.com/RasppleII/a2server/issues/20):
+Ivan Drucker submitted this in late October 2015 as [#20](https://github.com/RasppleII/a2server/issues/20):
 
 >Binary II wrapper for a file contains ProDOS metadata about file, e.g. file type/auxtype. Binary II is not a compression format, though it can wrap compressed files, including the "squeezed" format supported by BLU (Binary Library Utility) which makes Binary II files.
 >
