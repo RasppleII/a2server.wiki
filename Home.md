@@ -10,6 +10,6 @@ Finally large portions of A2SERVER's installer are useful as standalone componen
 
 Ivan has provided a fair bit of information and notes he's used up until now.  It ought to go here.
 
-[Apple II Archive Formats](https://github.com/RasppleII/a2server/wiki/Apple-II-Archive-Formats)
-[How to fix sys/cdevs.h error that prevents building on Raspbian](https://github.com/RasppleII/a2server/wiki/Fixing-sys-cdevs.h)
-[Commands for making binary tarballs](https://github.com/RasppleII/a2server/wiki/Commands-for-making-binary-tarballs)
+* [Apple II Archive Formats](https://github.com/RasppleII/a2server/wiki/Apple-II-Archive-Formats)
+* [How to fix sys/cdevs.h error that prevents building on Raspbian](https://github.com/RasppleII/a2server/wiki/Fixing-sys-cdevs.h)
+* [Commands for making binary tarballs](https://github.com/RasppleII/a2server/wiki/Commands-for-making-binary-tarballs)
