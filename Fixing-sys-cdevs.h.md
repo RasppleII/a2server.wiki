@@ -1,6 +1,6 @@
 # How to fix sys/cdevs.h error that prevents building on Raspbian
 
-@IvanExpert submitted this in late October 2015 as #40:
+Ivan Drucker submitted this in late October 2015 as [#40](https://github.com/RasppleII/a2server/issues/40):
 
 >Raspbian Wheezy ships broken, and if you need to build certain things, even after installing build-essential, you can still get an error that ca be fixed with:
 >
